@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Time Tracking Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="dashboard">
+    
+    <section class="profile-card">
+      <div class="profile-card__user-info">
+        <img src="./images/image-jeremy.png" alt="Jeremy Robson" class="profile-card__avatar">
+        <div class="profile-card__text">
+          <p class="profile-card__report-for">Report for</p>
+          <h1 class="profile-card__name">Jeremy Robson</h1>
+        </div>
+      </div>
+      
+      <nav class="profile-card__nav">
+        <ul>
+          <li><button class="nav-btn" data-timeframe="daily">Daily</button></li>
+          <li><button class="nav-btn active" data-timeframe="weekly">Weekly</button></li>
+          <li><button class="nav-btn" data-timeframe="monthly">Monthly</button></li>
+        </ul>
+      </nav>
+    </section>
+
+    <div class="activity-grid">
+      
+      <article class="activity-card activity-card--work">
+        <div class="activity-card__background">
+          <img src="./images/icon-work.svg" alt="" aria-hidden="true" class="activity-card__icon">
+        </div>
+        
+        <div class="activity-card__content">
+          <header class="activity-card__header">
+            <h2 class="activity-card__title">Work</h2>
+            <button class="activity-card__options" aria-label="Card options">
+              <img src="./images/icon-ellipsis.svg" alt="Options">
+            </button>
+          </header>
+          
+          <div class="activity-card__stats">
+            <p class="activity-card__current-time">32hrs</p>
+            <p class="activity-card__previous-time">Last Week - 36hrs</p>
+          </div>
+        </div>
+      </article>
+      <article class="activity-card activity-card--play">
+  <div class="activity-card__background">
+    <img src="./images/icon-play.svg" alt="" aria-hidden="true" class="activity-card__icon">
+  </div>
+  
+  <div class="activity-card__content">
+    <header class="activity-card__header">
+      <h2 class="activity-card__title">Play</h2>
+      <button class="activity-card__options" aria-label="Card options">
+        <img src="./images/icon-ellipsis.svg" alt="Options">
+      </button>
+    </header>
+    
+    <div class="activity-card__stats">
+      <p class="activity-card__current-time">10hrs</p>
+      <p class="activity-card__previous-time">Last Week - 8hrs</p>
+    </div>
+  </div>
+</article>
+<article class="activity-card activity-card--study">
+  <div class="activity-card__background">
+    <img src="./images/icon-play.svg" alt="" aria-hidden="true" class="activity-card__icon">
+  </div>
+  
+  <div class="activity-card__content">
+    <header class="activity-card__header">
+      <h2 class="activity-card__title">Study</h2>
+      <button class="activity-card__options" aria-label="Card options">
+        <img src="./images/icon-ellipsis.svg" alt="Options">
+      </button>
+    </header>
+    
+    <div class="activity-card__stats">
+      <p class="activity-card__current-time">10hrs</p>
+      <p class="activity-card__previous-time">Last Week - 8hrs</p>
+    </div>
+  </div>
+</article>
+
+  <article class="activity-card activity-card--exercise">
+  <div class="activity-card__background">
+    <img src="./images/icon-play.svg" alt="" aria-hidden="true" class="activity-card__icon">
+  </div>
+  
+  <div class="activity-card__content">
+    <header class="activity-card__header">
+      <h2 class="activity-card__title">Exercise</h2>
+      <button class="activity-card__options" aria-label="Card options">
+        <img src="./images/icon-ellipsis.svg" alt="Options">
+      </button>
+    </header>
+    
+    <div class="activity-card__stats">
+      <p class="activity-card__current-time">10hrs</p>
+      <p class="activity-card__previous-time">Last Week - 8hrs</p>
+    </div>
+  </div>
+</article>
+      <article class="activity-card activity-card--social">
+  <div class="activity-card__background">
+    <img src="./images/icon-play.svg" alt="" aria-hidden="true" class="activity-card__icon">
+  </div>
+  
+  <div class="activity-card__content">
+    <header class="activity-card__header">
+      <h2 class="activity-card__title">Social</h2>
+      <button class="activity-card__options" aria-label="Card options">
+        <img src="./images/icon-ellipsis.svg" alt="Options">
+      </button>
+    </header>
+    
+    <div class="activity-card__stats">
+      <p class="activity-card__current-time">10hrs</p>
+      <p class="activity-card__previous-time">Last Week - 8hrs</p>
+    </div>
+  </div>
+</article>
+<article class="activity-card activity-card--self-care">
+  <div class="activity-card__background">
+    <img src="./images/icon-play.svg" alt="" aria-hidden="true" class="activity-card__icon">
+  </div>
+  
+  <div class="activity-card__content">
+    <header class="activity-card__header">
+      <h2 class="activity-card__title">Self Care</h2>
+      <button class="activity-card__options" aria-label="Card options">
+        <img src="./images/icon-ellipsis.svg" alt="Options">
+      </button>
+    </header>
+    
+    <div class="activity-card__stats">
+      <p class="activity-card__current-time">10hrs</p>
+      <p class="activity-card__previous-time">Last Week - 8hrs</p>
+    </div>
+  </div>
+</article>
+
+  <script src="script.js"></script>
+</body>
+</html>
